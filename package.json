@@ -1,0 +1,17 @@
+{
+  "name": "lootlabs-bypass-api",
+  "version": "1.0.0",
+  "description": "Hybrid LootLabs bypasser - Playwright stealth for botd, pure HTTP for rest",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "got": "^12.6.1",
+    "playwright": "^1.58.2",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "ws": "^8.16.0"
+  }
+}
